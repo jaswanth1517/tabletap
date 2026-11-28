@@ -1,4 +1,4 @@
-# TableTap (DineSmart Hospitality OS)
+# TableTap (DineSmart Hotel OS)
 
 An end-to-end **QR Table Ordering, Kitchen Display System (KDS), Waiter Android APK, Real-Time Billing, and AI Operations Platform** built for restaurants and hospitality venues.
 
